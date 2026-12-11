@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SKM Menu — منيو إلكتروني لكل الأنشطة</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f766e">
+<link rel="stylesheet" href="assets/css/base.css">
+<style>
+  body{background:linear-gradient(170deg,#0f766e 0%,#0b3b38 52%,#0b1220 100%);color:#fff;min-height:100vh}
+  .hero{max-width:760px;margin:0 auto;padding:46px 20px 26px}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+  .brand .mark{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;font-weight:800}
+  .brand b{font-size:1.02rem;letter-spacing:.3px}
+  h1{font-size:2rem;line-height:1.25;margin-bottom:12px}
+  h1 em{font-style:normal;color:#fbbf24}
+  .lead{opacity:.86;font-size:1rem;max-width:46ch;margin-bottom:26px}
+  .cta{display:grid;gap:10px;margin-bottom:14px}
+  .cta a{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;color:#0b3b38;border-radius:16px;padding:15px 18px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .cta a span.s{font-weight:600;font-size:.8rem;color:#6b7280;display:block}
+  .cta a .go{font-size:1.2rem;color:#0f766e}
+  .cta a.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.24);box-shadow:none}
+  .cta a.ghost span.s{color:rgba(255,255,255,.7)}
+  .cta a.ghost .go{color:#fff}
+  .feats{display:grid;gap:10px;margin:30px 0 10px}
+  .feat{display:flex;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px}
+  .feat .ic{width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.12);display:grid;place-items:center;flex:0 0 auto;font-size:1.05rem}
+  .feat b{display:block;font-size:.95rem;margin-bottom:2px}
+  .feat p{font-size:.82rem;opacity:.75}
+  .foot{max-width:760px;margin:0 auto;padding:18px 20px 40px;font-size:.76rem;opacity:.6}
+  .demo-note{background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.35);color:#fde68a;border-radius:14px;padding:12px 14px;font-size:.82rem;margin-bottom:20px}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="brand"><div class="mark">S</div><b>SKM MENU</b></div>
+  <h1>منيو إلكتروني <em>لكل الأنشطة</em><br>من برنامج واحد</h1>
+  <p class="lead">كل محل له لينك منيو خاص ولوحة تحكم يعدّل منها أصنافه وأسعاره وصوره. اشتراك بتاريخ انتهاء، ومحلات غير محدودة على نفس السيرفر.</p>
+
+  <div class="demo-note">نسخة تجريبية للمعاينة — البيانات محفوظة في متصفحك فقط (localStorage) لحد ما نركّب نسخة السيرفر بـ MySQL.</div>
+
+  <div class="cta">
+    <a href="menu.html?b=cafe-alnour"><span>افتح منيو «كافيه النور»<span class="s">الصفحة اللي بيشوفها العميل على الموبايل</span></span><span class="go">←</span></a>
+    <a href="menu.html?b=koshary-elnour"><span>منيو «كشري النور»<span class="s">نفس البرنامج، محل تاني بلونه وأقسامه</span></span><span class="go">←</span></a>
+    <a class="ghost" href="admin.html?b=cafe-alnour"><span>لوحة تحكم صاحب المحل<span class="s">الدخول: owner / 1234</span></span><span class="go">←</span></a>
+    <a class="ghost" href="super.html"><span>لوحة مدير البرنامج<span class="s">إنشاء محل، الاشتراك، الإيقاف — admin / admin1234</span></span><span class="go">←</span></a>
+  </div>
+
+  <div class="feats">
+    <div class="feat"><div class="ic">🔗</div><div><b>لينك لكل محل</b><p>‎/m/اسم-المحل — صفحة سريعة، عربي RTL، موبايل أولاً.</p></div></div>
+    <div class="feat"><div class="ic">🗂️</div><div><b>أقسام وأصناف وأحجام</b><p>صور، وصف، أسعار مختلفة لكل حجم، وإظهار أو إخفاء أي صنف في ثانية.</p></div></div>
+    <div class="feat"><div class="ic">🎨</div><div><b>هوية المحل</b><p>لوجو ولونين يظبطوا شكل المنيو كله من غير أي كود.</p></div></div>
+    <div class="feat"><div class="ic">💳</div><div><b>اشتراك بتاريخ انتهاء</b><p>المدير العام يفعّل أو يوقف أي محل، والمنيو يتقفل لوحده عند الانتهاء.</p></div></div>
+  </div>
+</div>
+<div class="foot">SKM SYSTEMS · نسخة تجريبية 0.1 · <a href="README.md" style="color:#fbbf24">طريقة التشغيل</a></div>
+</body>
+</html>

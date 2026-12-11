@@ -1,0 +1,17 @@
+# credentials and local config never go in the repo
+config.php
+config.local.php
+.env
+.env.*
+*.pem
+*.key
+
+# uploads from real installs
+uploads/
+api/uploads/
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
+node_modules/

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>لوحة التحكم — SKM Menu</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f766e">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin">
+
+<section class="login" id="login" hidden>
+  <div class="card">
+    <h1>لوحة تحكم المحل</h1>
+    <p class="sub" id="loginBiz">ادخل بيانات حسابك</p>
+    <form id="loginForm" autocomplete="on">
+      <label class="field"><span>اسم المستخدم</span><input name="username" required autocomplete="username" value="owner"></label>
+      <label class="field"><span>كلمة السر</span><input name="password" type="password" required autocomplete="current-password" value="1234"></label>
+      <button class="btn block" type="submit">دخول</button>
+    </form>
+    <div class="demo">نسخة تجريبية: الدخول هنا داخل المتصفح فقط، وبعد نسخة السيرفر هيتحول لتسجيل دخول حقيقي بـ MySQL.</div>
+  </div>
+</section>
+
+<div id="app" hidden>
+  <div class="a-top"><div class="wrap">
+    <div class="logo" id="topLogo">S</div>
+    <div class="t"><b id="topName">—</b><span id="topSub">—</span></div>
+    <button class="out" id="logout">خروج</button>
+  </div></div>
+
+  <main class="wrap page" id="view"></main>
+
+  <nav class="tabbar" id="tabs">
+    <button data-tab="items" class="active"><span class="ic">🍽️</span>الأصناف</button>
+    <button data-tab="categories"><span class="ic">🗂️</span>الأقسام</button>
+    <button data-tab="settings"><span class="ic">🎨</span>الإعدادات</button>
+    <button data-tab="subscription"><span class="ic">💳</span>الاشتراك</button>
+  </nav>
+</div>
+
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet"></div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/seed.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

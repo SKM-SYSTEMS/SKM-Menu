@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مدير البرنامج — SKM Menu</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#111827">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+<style>body.admin{background:#f4f4f5}</style>
+</head>
+<body class="admin">
+
+<section class="login" id="login" hidden>
+  <div class="card">
+    <h1>مدير البرنامج</h1>
+    <p class="sub">إنشاء المحلات، الاشتراكات، والإيقاف</p>
+    <form id="loginForm">
+      <label class="field"><span>اسم المستخدم</span><input name="username" required value="admin"></label>
+      <label class="field"><span>كلمة السر</span><input name="password" type="password" required value="admin1234"></label>
+      <button class="btn block" type="submit">دخول</button>
+    </form>
+    <div class="demo">نسخة تجريبية: admin / admin1234</div>
+  </div>
+</section>
+
+<div id="app" hidden>
+  <div class="super-head"><div class="wrap">
+    <h1>SKM Menu — لوحة المدير</h1>
+    <button class="btn" id="logout">خروج</button>
+  </div></div>
+  <main class="wrap page" id="view"></main>
+</div>
+
+<div class="sheet-backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet"></div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/seed.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/super.js"></script>
+</body>
+</html>

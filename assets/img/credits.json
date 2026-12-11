@@ -1,0 +1,80 @@
+{
+ "koshary": {
+  "title": "File:Egyptian Food.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dina Said ",
+  "url": "https://commons.wikimedia.org/wiki/File%3AEgyptian_Food.jpg"
+ },
+ "chicken": {
+  "title": "File:Grilled chicken and fries.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "E4024",
+  "url": "https://commons.wikimedia.org/wiki/File%3AGrilled_chicken_and_fries.jpg"
+ },
+ "burger": {
+  "title": "File:Cheese Burger - Las Vegas.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "SchnitzelMannGreek.",
+  "url": "https://commons.wikimedia.org/wiki/File%3ACheese_Burger_-_Las_Vegas.jpg"
+ },
+ "pizza": {
+  "title": "File:Margherita Originale.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Mario56",
+  "url": "https://commons.wikimedia.org/wiki/File%3AMargherita_Originale.JPG"
+ },
+ "juice": {
+  "title": "File:A glass of orange juice (2014-12-23).JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "Lombroso",
+  "url": "https://commons.wikimedia.org/wiki/File%3AA_glass_of_orange_juice_%282014-12-23%29.JPG"
+ },
+ "kunafa": {
+  "title": "File:Knafeh From Yaffa Knafeh.jpg",
+  "license": "CC0",
+  "artist": "Theipu",
+  "url": "https://commons.wikimedia.org/wiki/File%3AKnafeh_From_Yaffa_Knafeh.jpg"
+ },
+ "mixgrill": {
+  "title": "File:Assorted North INDIAN Platter.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Pullak Parag Khetan",
+  "url": "https://commons.wikimedia.org/wiki/File%3AAssorted_North_INDIAN_Platter.jpg"
+ },
+ "mango": {
+  "title": "File:Rubicon mango drink.jpg",
+  "license": "CC0",
+  "artist": "Mx. Granger",
+  "url": "https://commons.wikimedia.org/wiki/File%3ARubicon_mango_drink.jpg"
+ },
+ "cake": {
+  "title": "File:Chocolate Cake Slice in bin (32180558890).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Willis Lam",
+  "url": "https://commons.wikimedia.org/wiki/File%3AChocolate_Cake_Slice_in_bin_%2832180558890%29.jpg"
+ },
+ "salad": {
+  "title": "File:Caesar salad in a plastic bowl.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "JIP",
+  "url": "https://commons.wikimedia.org/wiki/File%3ACaesar_salad_in_a_plastic_bowl.jpg"
+ },
+ "fries": {
+  "title": "File:Argentine-Style French Fries and Fried Egg.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Horacio Cambeiro",
+  "url": "https://commons.wikimedia.org/wiki/File%3AArgentine-Style_French_Fries_and_Fried_Egg.jpg"
+ },
+ "rice": {
+  "title": "File:Arabic rice.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "El Mono Español",
+  "url": "https://commons.wikimedia.org/wiki/File%3AArabic_rice.jpg"
+ },
+ "tea": {
+  "title": "File:Fresh mint tea in a glass.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Mark Jason Dominus",
+  "url": "https://commons.wikimedia.org/wiki/File%3AFresh_mint_tea_in_a_glass.jpg"
+ }
+}
