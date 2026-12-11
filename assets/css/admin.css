@@ -47,12 +47,12 @@ body.admin{background:#f6f4f0;padding-bottom:calc(var(--tab-h) + 18px)}
   position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);
   display:flex;padding-bottom:env(safe-area-inset-bottom)
 }
-.tabbar button{
+.tabbar button,.tabbar a{
   flex:1;background:none;border:0;padding:9px 4px 10px;display:grid;gap:2px;justify-items:center;
   color:var(--muted);font-size:.72rem;font-weight:700;cursor:pointer
 }
-.tabbar button .ic{font-size:1.18rem;line-height:1}
-.tabbar button.active{color:var(--brand)}
+.tabbar button .ic,.tabbar a .ic{font-size:1.18rem;line-height:1}
+.tabbar button.active,.tabbar a.active{color:var(--brand)}
 
 .formcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow-sm);margin-bottom:14px}
 .formcard h2{font-size:1rem;margin-bottom:12px}
